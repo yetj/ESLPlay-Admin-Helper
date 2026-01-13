@@ -1,0 +1,18 @@
+{
+  "name": "ESL Admin Helper",
+  "version": "2.0.3",
+  "author": "Kamil yetj Sękalski",
+  "manifest_version": 2,
+  "permissions": [
+    "*://play.eslgaming.com/*", "*://yetj.net/*", "*://*.playstation-esports.de/*", "*://*.eeuro2020.com/*"
+  ],
+  "browser_action": {
+    "default_icon": "icon.png",
+    "default_title": "ESL Admin Helper"
+  },
+  "icons": { "64": "icon.png" },
+  "content_scripts": [ {
+    "matches": [ "http://play.eslgaming.com/*", "https://play.eslgaming.com/*", "http://playstation-esports.de/*", "https://playstation-esports.de/*", "http://www.playstation-esports.de/*", "https://www.playstation-esports.de/*", "http://www.eeuro2020.com/*", "https://www.eeuro2020.com/*" ],
+    "js": [ "jquery.min.js", "script.js" ]
+  }] 
+}
